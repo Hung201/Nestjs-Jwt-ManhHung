@@ -8,6 +8,12 @@ export class CreateAuthDto {
 
     @IsOptional()
     name: string;
+
+    @IsOptional()
+    phone: string;
+
+    @IsOptional()
+    address: string;
 }
 
 export class CodeAuthDto {
